@@ -1,0 +1,1 @@
+Text, derrived using 'DataOutput' drawing data with key 'Version' from 'DataStore'.
