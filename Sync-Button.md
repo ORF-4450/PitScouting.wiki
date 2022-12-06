@@ -1,0 +1,2 @@
+The sync button triggers DataStorage to send data (Not pictures, yet) to a google form for data collection. It
+also receives data on current and future competitions; Competition names, team numbers, and team names.
