@@ -1,0 +1,25 @@
+The Scouting Team is made up of programmers. Sometimes, it is difficult to tell who gets final say. This is a list of jobs within the team, what it means to have that job, and what kind of power it has.
+
+* Scouting Captain
+    > Keeps the Scouting Team on schedule
+
+    > Outlines what needs to be done
+
+    > Finding out what needs to be scouted for (2022: Teleop upper hub shots, Auto lower hub shots, etc.)
+
+    > Reviewing code from the Scouting Team
+
+    > Assigns jobs to the Scouting Team
+
+    > Communicates with the rest of the Robotics Team
+
+
+    * Scouting Programmer
+        > 
+
+        > 
+
+        > 
+
+        > 
+
