@@ -13,6 +13,8 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
     > Communicates with the rest of the Robotics Team
 
+    >**Has power over Scouting Programmers**
+
 ***
 
  * Scouting Programmer
