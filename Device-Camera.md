@@ -1,0 +1,4 @@
+## Start()
+## Update()
+## OnClicked()
+## TakePhoto()
