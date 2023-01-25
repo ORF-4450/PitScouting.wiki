@@ -1,4 +1,4 @@
-# # Team Structure
+# Team Structure
 The Scouting Team is made up of programmers. Sometimes, it is difficult to tell who gets final say. This is a list of jobs within the team, what it means to have that job, and what kind of power it has.
 
 ## Scouting Captain
