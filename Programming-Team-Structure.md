@@ -13,13 +13,14 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
     > Communicates with the rest of the Robotics Team
 
+***
 
-    * Scouting Programmer
-        > Programs the Scouting App
+ * Scouting Programmer
+    > Programs the Scouting App
 
-        > Programs the Scouting Server
+    > Programs the Scouting Server
 
-        > Documents code they write
+    > Documents code they write
 
-        > 
+    > 
 
