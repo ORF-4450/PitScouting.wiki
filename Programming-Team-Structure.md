@@ -16,7 +16,6 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
     > **Has power over Scouting Programmers**
 
-***
 
 ## Scouting Programmer
     > Programs the Scouting App
