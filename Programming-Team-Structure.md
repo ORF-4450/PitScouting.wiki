@@ -15,9 +15,9 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 
     * Scouting Programmer
-        > 
+        > Programs the Scouting App
 
-        > 
+        > Programs the Scouting Server
 
         > 
 
