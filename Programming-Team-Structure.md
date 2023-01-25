@@ -1,6 +1,7 @@
+# # Team Structure
 The Scouting Team is made up of programmers. Sometimes, it is difficult to tell who gets final say. This is a list of jobs within the team, what it means to have that job, and what kind of power it has.
 
-* Scouting Captain
+## ## Scouting Captain
     > Keeps the Scouting Team on **schedule**
 
     > Outlines what needs to be done; **Assigns jobs** to Scouting Programmers
@@ -17,7 +18,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ***
 
- * Scouting Programmer
+## ## Scouting Programmer
     > Programs the Scouting App
 
     > Programs the Scouting Server
