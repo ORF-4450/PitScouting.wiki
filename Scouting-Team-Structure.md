@@ -7,7 +7,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
     > Outlines what needs to be done; **Assigns jobs** to Scouting Programmers
 
-    > Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lower hub shots, etc.)
+    >Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lower hub shots, etc.)
 
     > **Reviews code** from the Scouting Team
 
