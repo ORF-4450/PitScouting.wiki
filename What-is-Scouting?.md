@@ -1,6 +1,6 @@
 # What Is Scouting?
-Scouting is the act of collecting data on robotics teams during competitions. Scouting is necessary when alliance selection comes around.
-If our team is in the top 8 at a competition, we can use the scouting data to decide which teams we want to work with.
+Scouting is the act of collecting data on robotics teams during competitions. Scouting is necessary for alliance selection.
+When our team is in the top 8 at a competition, we can use the scouting data (data we have collected on our competition) to decide which teams we want to work with.
 
 ## Pit Scouting
 Pit scouting is data collection in the robotics pits (Where robots are worked on and repaired). We can take pictures, ask questions, and describe their robot.
