@@ -1,1 +1,0 @@
-Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1i6EP5j33vsVGDgUi5um9xAgpaEEznFEuHEcu2gV5E/edit#gid=1103749201), and [this google sheet](https://docs.google.com/spreadsheets/d/1De3G0N53tk8LeQx9lYFPNxRv6NTjTdZt8M8NXmXs2jE/edit#gid=1103749201).
