@@ -19,7 +19,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
         > Programs the Scouting Server
 
-        > 
+        > Documents code they write
 
         > 
 
