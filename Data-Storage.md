@@ -4,5 +4,15 @@ Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1
 # DataStore
 DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it away as .txt's, and reads that to send.
 
+## addData()
+## saveToFile()
+## isStaticKey()
+## sync()
+## syncRoutine()
+## pingTest()
+## downloadJson()
+## uploadData()
+## GetRequest()
+
 # DataStoreEditor
 DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs.
