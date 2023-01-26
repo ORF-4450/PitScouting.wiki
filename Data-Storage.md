@@ -28,11 +28,12 @@ ResultText
 ### downloadResultText
 ResultText
 
-## **Functions**
+## Functions
 ### Start()
 ### LateUpdate()
 ### addData()
 addData(string, string, bool)
+
 addData(string, string, bool, DataInput)
 ### saveToFile()
 saveToFile(bool)
