@@ -5,17 +5,28 @@ Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1
 DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it away as .txt's, and reads that to send.
 
 ## Variables
-### Dictionary<string, string> data
-### Dictionary<string, DataInput> inputs
-### string ServerBaseURL
-### string[] Version
-### GoogleForm GoogleForm
-### string DataStorageKey
-### string appName
-### UnityWebRequest CurrentDownloadRequest
-### UnityWebRequest CurrentUploadRequest
-### ResultText uploadResultText
-### ResultText downloadResultText
+### data
+Dictionary<string, string>
+### inputs
+Dictionary<string, DataInput>
+### ServerBaseURL
+string
+### Version
+string[]
+### GoogleForm
+GoogleForm
+### DataStorageKey
+string
+### appName
+string 
+### CurrentDownloadRequest
+UnityWebRequest 
+### CurrentUploadRequest
+UnityWebRequest 
+### uploadResultText
+ResultText 
+### downloadResultText
+ResultText 
 ## Start()
 ## LateUpdate()
 ## addData()
