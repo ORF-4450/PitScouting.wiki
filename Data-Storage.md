@@ -28,7 +28,7 @@ ResultText
 ### downloadResultText
 ResultText
 
-## Functions
+## **Functions**
 ### Start()
 ### LateUpdate()
 ### addData()
