@@ -1,4 +1,4 @@
-##Variables
+## Variables
 ### DS
 **DataStorage**
 ### key
@@ -9,6 +9,6 @@
 **string**
 ### text
 **Text**
-##Functions
+## Functions
 ### Start()
 ### LateUpdate()
