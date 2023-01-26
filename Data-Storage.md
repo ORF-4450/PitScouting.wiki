@@ -4,6 +4,8 @@ Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1
 # DataStore
 DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it away as .txt's, and reads that to send.
 
+DataStorage is essentially a library for the rest of the app.
+
 ## Variables
 ### data
 Dictionary<string, string>
