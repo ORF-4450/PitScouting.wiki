@@ -28,24 +28,24 @@ ResultText
 ### downloadResultText
 ResultText
 
-
-## Start()
-## LateUpdate()
-## addData()
-### addData(string, string, bool)
-### addData(string, string, bool, DataInput)
-## saveToFile()
-### saveToFile(bool)
-## saveAndClear()
-## isStaticKey()
-### isStaticKey(string)
-## sync()
-## syncRoutine()
-## pingTest()
-## downloadJson()
-## uploadData()
-## GetRequest()
-### GetRequest(string, Action<UnityWebRequest>)
+##Functions
+### Start()
+### LateUpdate()
+### addData()
+addData(string, string, bool)
+addData(string, string, bool, DataInput)
+### saveToFile()
+saveToFile(bool)
+### saveAndClear()
+### isStaticKey()
+isStaticKey(string)
+### sync()
+### syncRoutine()
+### pingTest()
+### downloadJson()
+### uploadData()
+### GetRequest()
+GetRequest(string, Action<UnityWebRequest>)
 
 # DataStoreEditor
 DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs.
