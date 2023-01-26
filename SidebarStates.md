@@ -1,14 +1,14 @@
 ## Variables
 ### Objects
-**List<GameObject>**
+**List\<GameObject>**
 ### BoolStateZero
-**List<bool>**
+**List\<bool>**
 ### BoolStateOne
-**List<bool>**
+**List\<bool>**
 ### BoolStateTwo
-**List<bool>**
+**List\<bool>**
 ### BoolStateList
-**List<bool>**
+**List\<bool>**
 ## Functions
 ### SwitchState()
 SwitchState(int)
