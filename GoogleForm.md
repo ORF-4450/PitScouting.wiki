@@ -1,10 +1,11 @@
 ## Variables
 ### formURL
-string
+**string**
 ### DS
-DataStorage
+**DataStorage**
 ### keys
-string[]
+**string[]**
+
 ## Functions
 ### Post()
 Post(Dictionary<string,string>, string)
