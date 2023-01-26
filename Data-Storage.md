@@ -26,7 +26,9 @@ UnityWebRequest
 ### uploadResultText
 ResultText 
 ### downloadResultText
-ResultText 
+ResultText
+
+
 ## Start()
 ## LateUpdate()
 ## addData()
