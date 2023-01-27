@@ -52,10 +52,10 @@ Due to the app having multiple DataStore objects (one for pit scouting and anoth
 appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
 
 ### CurrentDownloadRequest
-[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)
+**[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)**
 
 ### CurrentUploadRequest
-[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)
+**[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)**
 
 ### uploadResultText
 **[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
