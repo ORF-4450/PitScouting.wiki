@@ -117,6 +117,8 @@ Check to see if internet is available. If it is not, return
 If internet is available, return
 > "Success! Internet Avalible."
 
+and trigger [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine)
+
 ### syncRoutine()
 
 ### pingTest()
