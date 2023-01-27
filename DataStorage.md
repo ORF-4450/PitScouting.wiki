@@ -93,7 +93,15 @@ Adds string "" under key "ScouterName", giving object ScouterName a place to sto
 **addData(string, string, bool, DataInput)**
 
 ### saveToFile()
-saveToFile(bool)
+**saveToFile()**
+
+Triggers saveToFile(bool), with input false
+
+**saveToFile(bool)**
+
+If true,
+
+If false,
 
 ### saveAndClear()
 
