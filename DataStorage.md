@@ -42,7 +42,7 @@ appName is a legacy string from when there were two scouting apps; one for pit s
 ### lastPingTest
 **bool**
 
-lastPingTest allows the app to know if it has successfully connected to the server. It initializes as false, and is set to true by [pingTest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#pingtest). If lastPingTest is false, [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) will return an error.
+lastPingTest allows the app to know if it has successfully connected to the server. It initializes as false, and is set to true by [pingTest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#pingtest). If lastPingTest is false, [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) will return "Failed to connect to server, please try again later."
 
 ### CurrentDownloadRequest
 UnityWebRequest
