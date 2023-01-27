@@ -13,18 +13,23 @@ Dictionary<string, string>
 Dictionary<string, DataInput>
 ### ServerBaseURL
 **string**
+
 URL to fetch json event data from; the app used to also send data here. ServerBaseURL is the server's URL (For example: "https://orf-4450scoutingapp.azurewebsites.net/").
 ### Version
 **string[]**
+
 Version is a 3 string array that holds the app's current version number. DataStorage will compare this array with the server's version number. If it is slightly different (2nd or 3rd version number difference), it will give the warning: "Minor Version Mismatch". If it is majorly out of date (1st number/Year difference), it will give the warning:"Major/Year Version Mismatch". These warnings are given in GetRequest().
 ### GoogleForm
 **GoogleForm**
+
 GoogleForm script to reference when uploading data.
 ### DataStorageKey
 **string**
+
 Due to the app having multiple DataStore objects (one for pit scouting and another for stands scouting), they need a way to detect whether data (.txt/.png files) belongs to itself. This is achieved by putting a special string, DataStorageKey before the filename. The code can then skip all files that do not start with DataStorageKey.
 ### appName
 **string**
+
 appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
 ### CurrentDownloadRequest
 UnityWebRequest
@@ -32,9 +37,11 @@ UnityWebRequest
 UnityWebRequest
 ### uploadResultText
 **ResultText**
+
 The ResultText script to push text to. The ResultText script tells the result text object what to display when syncing with the server.
 ### downloadResultText
 **ResultText**
+
 Legacy. The app used to have two places to put result text from syncing with the server; one for upload, and one for download. They have since been merged.
 
 ## Functions
