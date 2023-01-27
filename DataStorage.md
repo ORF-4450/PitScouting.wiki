@@ -142,7 +142,7 @@ pingTest reads a page of the server that says "pong" and outputs received text t
 
 ### uploadData()
 
-**uploadData()
+**uploadData()**
 
 ### GetRequest()
 GetRequest(string, Action<[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)>)
