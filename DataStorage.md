@@ -12,7 +12,7 @@ DataStorage is essentially a library for the rest of the app.
 
 
 ### inputs
-Dictionary**<string, DataInput>**
+**Dictionary<string, DataInput>**
 
 
 ### ServerBaseURL
