@@ -63,8 +63,6 @@ lastPingTest allows the app to know if it has successfully connected to the serv
 > "Failed to connect to server, please try again later."
 
 
-***
-
 
 ## Functions
 
