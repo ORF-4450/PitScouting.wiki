@@ -52,10 +52,10 @@ Due to the app having multiple DataStore objects (one for pit scouting and anoth
 appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
 
 ### CurrentDownloadRequest
-UnityWebRequest
+[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)
 
 ### CurrentUploadRequest
-UnityWebRequest
+[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)
 
 ### uploadResultText
 **[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
@@ -114,7 +114,7 @@ pingTest reads a page of the server that says "pong" and outputs received text t
 ### uploadData()
 
 ### GetRequest()
-GetRequest(string, Action<UnityWebRequest>)
+GetRequest(string, Action<[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)>)
 
 # [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor)
 DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs. If a variable needs to be added/removed from DataStorage's inspector menu, this is the place to change it.
