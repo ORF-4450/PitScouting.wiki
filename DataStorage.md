@@ -36,13 +36,14 @@ UnityWebRequest
 ### CurrentUploadRequest
 UnityWebRequest
 ### uploadResultText
-**ResultText**
+**[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
 
-The ResultText script to push text to. The ResultText script tells the result text object what to display when syncing with the server.
+The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText) script to push text to. The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)script tells the result text object what to display when syncing with the server.
+
 ### downloadResultText
-**ResultText**
+**[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
 
-Legacy. The app used to have two places to put result text from syncing with the server; one for upload, and one for download. They have since been merged.
+Legacy. The app used to have two places to put result text from syncing with the server; one for upload, and one for download. They have since been merged into one object.
 
 ## Functions
 ### Start()
