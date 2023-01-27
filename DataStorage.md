@@ -39,11 +39,6 @@ Due to the app having multiple DataStore objects (one for pit scouting and anoth
 
 appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
 
-### lastPingTest
-**bool**
-
-lastPingTest allows the app to know if it has successfully connected to the server. It initializes as false, and is set to true by [pingTest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#pingtest). If lastPingTest is false, [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) will return "Failed to connect to server, please try again later."
-
 ### CurrentDownloadRequest
 UnityWebRequest
 
@@ -59,6 +54,17 @@ The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText) script
 **[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
 
 Legacy. The app used to have two places to put result text from syncing with the server; one for upload, and one for download. They have since been merged into one object.
+
+### lastPingTest
+**bool**
+
+lastPingTest allows the app to know if it has successfully connected to the server. It initializes as false, and is set to true by [pingTest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#pingtest). If lastPingTest is false, [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) will return 
+
+> "Failed to connect to server, please try again later."
+
+
+***
+
 
 ## Functions
 
