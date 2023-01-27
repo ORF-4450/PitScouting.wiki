@@ -123,7 +123,7 @@ and trigger [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataSto
 ### syncRoutine()
 
 ### pingTest()
-pingTest()
+**pingTest()**
 
 pingTest reads a page of the server that says "pong" and outputs received text to the debug log. If it reads "pong", it sets bool [lastPingTest](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#lastpingtest) to true and allows [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) to function.
 
