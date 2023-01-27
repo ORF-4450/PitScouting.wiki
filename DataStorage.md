@@ -38,7 +38,7 @@ If it is majorly out of date (1st number/Year difference), it will give the warn
 These warnings are sent from [GetRequest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#getrequest).
 
 ### GoogleForm
-**GoogleForm**
+**[GoogleForm](https://github.com/ORF-4450/PitScouting/wiki/GoogleForm)**
 
 GoogleForm script to reference when uploading data.
 ### DataStorageKey
