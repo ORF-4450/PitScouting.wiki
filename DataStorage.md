@@ -35,7 +35,7 @@ Version is a 3 string array that holds the app's current version number. DataSto
 If it is majorly out of date (1st number/Year difference), it will give the warning:
 > "Major/Year Version Mismatch".
 
-These warnings are given in GetRequest().
+These warnings are sent from [GetRequest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#getrequest).
 
 ### GoogleForm
 **GoogleForm**
