@@ -79,7 +79,7 @@ lastPingTest allows the app to know if it has successfully connected to the serv
 ## Functions
 
 ### Start()
-Start()
+**Start()**
 
 Adds [version](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#version) number to dictionary [data](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#data) under key "Version".
 
@@ -88,9 +88,9 @@ Adds string "" under key "ScouterName", giving object ScouterName a place to sto
 ### LateUpdate()
 
 ### addData()
-addData(string, string, bool)
+**addData(string, string, bool)**
 
-addData(string, string, bool, DataInput)
+**addData(string, string, bool, DataInput)**
 
 ### saveToFile()
 saveToFile(bool)
