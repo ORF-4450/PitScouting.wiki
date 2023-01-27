@@ -48,7 +48,7 @@ UnityWebRequest
 ### uploadResultText
 **[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
 
-The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText) script to push text to. The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)script tells the result text object what to display when syncing with the server.
+The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText) script to push text to. The [ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText) script tells the result text object what to display when syncing with the server.
 
 ### downloadResultText
 **[ResultText](https://github.com/ORF-4450/PitScouting/wiki/ResultText)**
@@ -79,6 +79,9 @@ isStaticKey(string)
 ### syncRoutine()
 
 ### pingTest()
+pingTest()
+
+pingTest reads a page of the server that says "pong" and outputs received text to the debug log. If it reads "pong", it sets bool LastPingTest to true and allows [SyncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) to function.
 
 ### downloadJson()
 
