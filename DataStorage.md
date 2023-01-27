@@ -1,0 +1,61 @@
+# Where is Data Stored?
+Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1i6EP5j33vsVGDgUi5um9xAgpaEEznFEuHEcu2gV5E/edit#gid=1103749201), and [this google sheet](https://docs.google.com/spreadsheets/d/1De3G0N53tk8LeQx9lYFPNxRv6NTjTdZt8M8NXmXs2jE/edit#gid=1103749201).
+
+# DataStore
+DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it away as .txt's, and reads that to send.
+
+DataStorage is essentially a library for the rest of the app.
+
+## Variables
+### data
+Dictionary<string, string>
+### inputs
+Dictionary<string, DataInput>
+### ServerBaseURL
+**string**
+URL to fetch json event data from; the app used to also send data here. ServerBaseURL is the server's URL (For example: "https://orf-4450scoutingapp.azurewebsites.net/").
+### Version
+**string[]**
+Version is a 3 string array that holds the app's current version number. DataStorage will compare this array with the server's version number. If it is slightly different (2nd or 3rd version number difference), it will give the warning: "Minor Version Mismatch". If it is majorly out of date (1st number/Year difference), it will give the warning:"Major/Year Version Mismatch". These warnings are given in GetRequest().
+### GoogleForm
+**GoogleForm**
+GoogleForm script to reference when uploading data.
+### DataStorageKey
+**string**
+Due to the app having multiple DataStore objects (one for pit scouting and another for stands scouting), they need a way to detect whether data (.txt/.png files) belongs to itself. This is achieved by putting a special string, DataStorageKey before the filename. The code can then skip all files that do not start with DataStorageKey.
+### appName
+**string**
+appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
+### CurrentDownloadRequest
+UnityWebRequest
+### CurrentUploadRequest
+UnityWebRequest
+### uploadResultText
+**ResultText**
+The ResultText script to push text to. The ResultText script tells the result text object what to display when syncing with the server.
+### downloadResultText
+**ResultText**
+Legacy. The app used to have two places to put result text from syncing with the server; one for upload, and one for download. They have since been merged.
+
+## Functions
+### Start()
+### LateUpdate()
+### addData()
+addData(string, string, bool)
+
+addData(string, string, bool, DataInput)
+### saveToFile()
+saveToFile(bool)
+### saveAndClear()
+### isStaticKey()
+isStaticKey(string)
+### sync()
+### syncRoutine()
+### pingTest()
+### downloadJson()
+### uploadData()
+### GetRequest()
+GetRequest(string, Action<UnityWebRequest>)
+
+# [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor)
+DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs.
