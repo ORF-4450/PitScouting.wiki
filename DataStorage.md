@@ -7,8 +7,8 @@ Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1
 
 DataStorage's inspector is controlled by [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor), rather than being auto-generated. If a variable input or function calling button is required, [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor) is where this happens.
 
-# DataStore
-DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it as .txt's, and interfaces with [GoogleForm](https://github.com/ORF-4450/PitScouting/wiki/GoogleForm) in order to store the data in the cloud.
+# DataStorage
+DataStorage is a script designed to store, receive, and send data. It interprets data, stores it as .txt's, and interfaces with [GoogleForm](https://github.com/ORF-4450/PitScouting/wiki/GoogleForm) in order to store the data in the cloud.
 
 DataStorage is essentially a library for the rest of the app.
 
