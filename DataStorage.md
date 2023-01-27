@@ -5,7 +5,7 @@ Data is stored in [this google sheet](https://docs.google.com/spreadsheets/d/1N1
 
 **Variables won't appear in Unity Inspector**
 
-DataStorage's inspector is controlled by [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor), rather than being auto-generated. If adding/removing a variable or calling a function is needed in the inspector, [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor) is where this happens.
+DataStorage's inspector is controlled by [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor), rather than being auto-generated. If a variable input or function calling button is required, [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor) is where this happens.
 
 # DataStore
 DataStore is a script that is designed to store, receive, and send data. It interprets data, stores it as .txt's, and interfaces with [GoogleForm](https://github.com/ORF-4450/PitScouting/wiki/GoogleForm) in order to store the data in the cloud.
