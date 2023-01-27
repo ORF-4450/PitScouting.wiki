@@ -39,6 +39,11 @@ Due to the app having multiple DataStore objects (one for pit scouting and anoth
 
 appName is a legacy string from when there were two scouting apps; one for pit scouting, and another for stands scouting. It used to allow the server to separate/interpret pit and stands data.
 
+### lastPingTest
+**bool**
+
+lastPingTest allows the app to know if it has successfully connected to the server. It initializes as false, and is set to true by [pingTest()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#pingtest). If lastPingTest is false, [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) will return an error.
+
 ### CurrentDownloadRequest
 UnityWebRequest
 
@@ -81,7 +86,7 @@ isStaticKey(string)
 ### pingTest()
 pingTest()
 
-pingTest reads a page of the server that says "pong" and outputs received text to the debug log. If it reads "pong", it sets bool LastPingTest to true and allows [SyncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) to function.
+pingTest reads a page of the server that says "pong" and outputs received text to the debug log. If it reads "pong", it sets bool LastPingTest to true and allows [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) to function.
 
 ### downloadJson()
 
