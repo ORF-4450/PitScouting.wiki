@@ -29,7 +29,13 @@ URL to fetch json event data from; the app used to also send data here. ServerBa
 ### Version
 **string[]**
 
-Version is a 3 string array that holds the app's current version number. DataStorage will compare this array with the server's version number. If it is slightly different (2nd or 3rd version number difference), it will give the warning: "Minor Version Mismatch". If it is majorly out of date (1st number/Year difference), it will give the warning:"Major/Year Version Mismatch". These warnings are given in GetRequest().
+Version is a 3 string array that holds the app's current version number. DataStorage will compare this array with the server's version number. If it is slightly different (2nd or 3rd version number difference), it will give the warning:
+> "Minor Version Mismatch".
+
+If it is majorly out of date (1st number/Year difference), it will give the warning:
+> "Major/Year Version Mismatch".
+
+These warnings are given in GetRequest().
 
 ### GoogleForm
 **GoogleForm**
