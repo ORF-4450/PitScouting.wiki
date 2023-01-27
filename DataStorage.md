@@ -114,6 +114,7 @@ return true. Else, return false.
 Check to see if internet is available. If it is not, return
 > "Error. Check internet connection!"
 
+
 If internet is available, return
 > "Success! Internet Avalible."
 
