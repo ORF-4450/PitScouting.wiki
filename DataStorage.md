@@ -88,4 +88,4 @@ isStaticKey(string)
 GetRequest(string, Action<UnityWebRequest>)
 
 # [DataStoreEditor](https://github.com/ORF-4450/PitScouting/wiki/DataStoreEditor)
-DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs.
+DataStoreEditor is a script that controls the inspector menu (Editor in Unity). It creates buttons to trigger functions and text boxes for text inputs. If a variable needs to be added/removed from DataStorage's inspector menu, this is the place to change it.
