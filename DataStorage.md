@@ -136,8 +136,13 @@ and trigger [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataSto
 pingTest reads a page of the server that says "pong" and outputs received text to the debug log. If it reads "pong", it sets bool [lastPingTest](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#lastpingtest) to true and allows [syncRoutine()](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#syncroutine) to function.
 
 ### downloadJson()
+**downloadJson()**
+
+
 
 ### uploadData()
+
+**uploadData()
 
 ### GetRequest()
 GetRequest(string, Action<[UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html)>)
