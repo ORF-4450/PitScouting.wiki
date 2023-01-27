@@ -1,4 +1,4 @@
-#Welcome!
+# Welcome!
 Welcome to the ORF Scouting wiki!
 
 # What Is Scouting?
