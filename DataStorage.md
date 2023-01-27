@@ -98,9 +98,24 @@ saveToFile(bool)
 ### saveAndClear()
 
 ### isStaticKey()
-isStaticKey(string)
+**isStaticKey(string)**
+
+If the input string is one of:
+* ScouterName
+* ScouterTeamNumber
+* Version
+* EventKey
+
+return true. Else, return false.
 
 ### sync()
+**sync()**
+
+Check to see if internet is available. If it is not, return
+> "Error. Check internet connection!"
+
+If internet is available, return
+> "Success! Internet Avalible."
 
 ### syncRoutine()
 
