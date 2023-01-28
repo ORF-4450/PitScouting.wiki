@@ -35,14 +35,6 @@ The end result is either turning toggle on or off dependent on the object argume
 
 It prints out a warning. 
 
-
-Will remove soon but why don't we do 
-Debug.LogWarning($"Problem changing data for {this.gameObject.name} passed object {change.ToString()} instead of a boolean.");
-instead of
-Debug.LogWarning("Problem changinmg data for " + this.gameObject.name + " passed object " + change.ToString() + " instead of a boolean.");
-
-Also theres a typo, you have changinmg instead of changing
-
 ### clearData()
 
 Turns off the toggle, regardless of state
