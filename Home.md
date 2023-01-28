@@ -5,6 +5,10 @@ Welcome to the ORF Scouting wiki!
 Scouting is the act of collecting data on robotics teams during competitions. Scouting is necessary for alliance selection.
 When our team is in the top 8 at a competition, we can use the scouting data (data we have collected on our competition) to decide which teams we want to work with.
 
+## Why Do We Scout?
+
+[Why Scouting Is Done In FRC](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68)
+
 ## Pit Scouting
 Pit scouting is data collection in the robotics pits (Where robots are worked on and repaired). We can take pictures, ask questions, and describe their robot.
 
