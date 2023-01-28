@@ -32,7 +32,7 @@ DI: the object calling it
 
 <br>
 
-It also sets text to the prefix, count, and suffix combined.
+It also sets text to the prefix, count as a string, and suffix combined.
 ### changeData()
 **changeData(object)**
 
