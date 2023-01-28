@@ -41,4 +41,4 @@ Turns off the toggle, regardless of state
 ### Update()
 Every frame it calls addData in 
 [DataStorage](https://github.com/ORF-4450/PitScouting/blob/30ff7a5c1f04d8b5e709cee13d8ea81be590a376/Assets/DataStorage.cs#L66) 
-with key: name of the object, value: checked or unchecked response based on toggle, overwrite: always true, and DI: the object calling it
+with key: name of the gameObject this script is on, value: checked or unchecked response based on toggle, overwrite: always true, and DI: the object calling it
