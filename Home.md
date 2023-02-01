@@ -3,13 +3,15 @@ Welcome to the ORF Scouting wiki!
 
 ## How To Scout
 
+
 **Help! I found a bug!**
 
-> 1. Restart the device
-> 2. If that didn't fix it, contact a member of the scouting team. They will then:
-> > 1. Diagnose the problem: It may be miscommunication rather than a bug
-> > 2. If the bug is not critical, the problem may be fixed after the competition
-> > 3. If the bug is critical and halts scouting, the member of the scouting team can send the problem to a higher up (Scouting Captain) to solve.
+1. Restart the device
+2. If that didn't fix it, contact a member of the scouting team. They will then:
+1. Diagnose the problem: It may be miscommunication rather than a bug
+2. If the bug is not critical, the problem may be fixed after the competition
+3. If the bug is critical and halts scouting, the member of the scouting team can send the problem to a higher up (Scouting Captain) to solve.
+
 
 
 **How do I know what team I should be scouting?**
@@ -19,11 +21,14 @@ You will find your scouting position on the back of your tablet, on a long piece
 If possible, it would be great to use personal devices for scouting, as we don't have backup devices. Meet the scouting captain to discuss uploading the app to your Android device.
 
 
+
 **When do we scout?**
 
 Placeholder Text
 
 ## How to update the app
+
+Placeholder Text
 
 # What Is Scouting?
 Scouting is the act of collecting data on robotics teams during competitions. Scouting is necessary for alliance selection.
@@ -31,7 +36,9 @@ When our team is in the top 8 at a competition, we can use the scouting data (da
 
 ## Why Do We Scout?
 
-[Why Scouting Is Done In FRC](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68)
+From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68) on [chiefdelphi.com](https://www.chiefdelphi.com/):
+
+> "Picking by winning record does not give you the best team, it only means you picked a robot that was on winning teams. Scouting is the only way to know where the good robots are. Great robots can be on loosing teams, just as bad robots can be on winning teams."
 
 ## Why an App?
 
