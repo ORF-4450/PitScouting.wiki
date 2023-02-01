@@ -19,6 +19,10 @@ You will find your scouting position on the back of your tablet, on a long piece
 If possible, it would be great to use personal devices for scouting, as we don't have backup devices. Meet the scouting captain to discuss uploading the app to your Android device.
 
 
+**When do we scout?**
+
+Placeholder Text
+
 ## How to update the app
 
 # What Is Scouting?
