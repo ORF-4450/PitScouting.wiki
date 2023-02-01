@@ -9,6 +9,10 @@ When our team is in the top 8 at a competition, we can use the scouting data (da
 
 [Why Scouting Is Done In FRC](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68)
 
+## Why an App?
+
+Placeholder Text
+
 ## Pit Scouting
 Pit scouting is data collection in the robotics pits (Where robots are worked on and repaired). We can take pictures, ask questions, and describe their robot.
 
