@@ -34,6 +34,8 @@ DataStorage script to pull data from.
 ### loadMenu()
 **loadMenu()**
 
+Sets other menus (Main and Scouting Menus) and the File Menu [SetActive](https://docs.unity3d.com/ScriptReference/GameObject.SetActive.html) booleans to true.
+
 ### Start()
 **Start()**
 
