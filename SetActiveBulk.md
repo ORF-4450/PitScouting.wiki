@@ -17,4 +17,4 @@
 ### SetState()
 **SetState()**
 
-Sets objects in `Objects` to their respective boolean in `Bools`.
+Sets objects in `[Objects](https://github.com/ORF-4450/PitScouting/wiki/SetActiveBulk#objects)` to their respective boolean in `[Bools](https://github.com/ORF-4450/PitScouting/wiki/SetActiveBulk#bools)`.
