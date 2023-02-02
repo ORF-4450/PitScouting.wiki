@@ -2,18 +2,28 @@
 ### ds
 **DataStorage**
 
-Reference to Programmer-made script "DataStorage"
+DataStorage object to send data to.
+
+
 ### prefix
 **string**
+
+Text to display in front of [count](https://github.com/ORF-4450/PitScouting/wiki/DataCounter#count) when displayed. This does not get sent to [DataStorage](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#datastorage)
+
 ### suffix
 **string**
+
+Text to display after [count](https://github.com/ORF-4450/PitScouting/wiki/DataCounter#count) when displayed. This does not get sent to [DataStorage](https://github.com/ORF-4450/PitScouting/wiki/DataStorage#datastorage).
+
 ### text
 **Text**
 
-Reference to Unity-made script "Text"
+Text component to the send current number to.
+
 ### count
 **int**
 
+The current number to display. Can be changed via [adjectCount()](https://github.com/ORF-4450/PitScouting/wiki/DataCounter#adjustcount)
 
 ## Functions
 ### Start()
