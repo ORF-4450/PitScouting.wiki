@@ -1,19 +1,23 @@
 ### dropdown
 **Dropdown**
 
-Reference to Unity-made script
+Dropdown component of GameObject.
+
 ### ETD
 **EventTeamData**
 
-Reference to Programmer-made script
+EventTeamData script to pull data from.
+
 ### DS
 **DataStorage**
 
-Reference to Programmer-made script
-
+DataStorage script to push data to.
 
 ## Functions
+
 ### Start()
+**Start()**
+
 calls refresh
 
 dropdown.AddOptions(new List<Dropdown.OptionData>() { new Dropdown.OptionData("ERR - Please Sync") }); (unsure what to write here)
@@ -29,7 +33,10 @@ value: "0"
 overwrite: true
 
 DI: the object this component is on
+
 ### LateUpdate()
+**LateUpdate()**
+
 If the text in dropdown is "ERR - Please Sync" it returns
 
 It creates a new string Teamnumber and sets it to dropdown.captionText.text.Split(' ')[0]
@@ -41,10 +48,16 @@ key: "Teamnumber"
 value: whatever teamNumber.Split(' ')[0] does
 
 overwrite: true
+
 ### clear()
+**clear()**
+
 It calls ClearOptions() and RefreshShownValue() from dropdown
+
 ### refresh()
-**DID NOT HAVE TIME TO FINISH**
+**refresh()**
+
+
 ### changeData
 **changeData(object)**
 
