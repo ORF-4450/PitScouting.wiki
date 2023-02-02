@@ -1,7 +1,7 @@
 # Welcome!
 Welcome to the ORF Scouting wiki!
 
-## How To Scout
+# How To Scout
 
 
 **Help! I found a bug!**
@@ -26,7 +26,7 @@ If possible, it would be great to use personal devices for scouting, as we don't
 
 Placeholder Text
 
-## How to update the app
+# How to update the app
 
 Placeholder Text
 
