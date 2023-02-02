@@ -22,6 +22,10 @@
 
 ## Functions
 ### Start()
+**Start()**
 ### Update()
+**Update()**
 ### OnClicked()
+**OnClicked()**
 ### TakePhoto()
+**TakePhoto()**
