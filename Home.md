@@ -35,21 +35,27 @@ Placeholder Text
 Placeholder Text
 
 # What Is Scouting?
-Scouting is the act of collecting data on robotics teams during competitions. Scouting is necessary for alliance selection.
+Scouting is the act of collecting data on robots and their teams during both competition and build season. We collect a [description of their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting), and the [team's performance with their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting). Scouting is necessary for alliance selection.
 When our team is in the top 8 at a competition, we can use the scouting data (data we have collected on our competition) to decide which teams we want to work with.
-
-## Why Do We Scout?
-
-From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68) on [chiefdelphi.com](https://www.chiefdelphi.com/):
-
-> "Picking by winning record does not give you the best team, it only means you picked a robot that was on winning teams. Scouting is the only way to know where the good robots are. Great robots can be on loosing teams, just as bad robots can be on winning teams."
-
-## Why an App?
-
-Placeholder Text
 
 ## Pit Scouting
 Pit scouting is data collection in the robotics pits (Where robots are worked on and repaired). We can take pictures, ask questions, and describe their robot.
 
 ## Stands Scouting
 Stands scouting is data collection in the stands, where we watch the game. Every game, 6 scouters watch 1 robot each on the field (Each scouter is assigned a starting location. The robot that is placed in this location will be the robot they scout). They will record not how many points the robot got, but where the points are coming from, and when (Autonomous vs Teleop vs Endgame).
+
+## Online Research
+
+Placeholder Text
+
+## Why don't we pick robots by winning record?
+
+From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-beneficial/384270/68) on [chiefdelphi.com](https://www.chiefdelphi.com/):
+
+> "Picking by winning record does not give you the best team, it only means you picked a robot that was on winning teams. Scouting is the only way to know where the good robots are. Great robots can be on loosing teams, just as bad robots can be on winning teams."
+
+
+
+## Why an App?
+
+Placeholder Text
