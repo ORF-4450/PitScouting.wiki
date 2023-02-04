@@ -35,8 +35,11 @@ Placeholder Text
 Placeholder Text
 
 # What Is Scouting?
-Scouting is the act of collecting data on robots and their teams during both competition and build season. We collect a [description of their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting), and the [team's performance with their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting). Scouting is necessary for alliance selection.
-When our team is in the top 8 at a competition, we can use the scouting data (data we have collected on our competition) to decide which teams we want to work with.
+Scouting is the act of collecting data on robots and their teams during both competition and [build season](https://github.com/ORF-4450/PitScouting/wiki#online-research). We collect a [description of their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting), and the [team's performance with their robot](https://github.com/ORF-4450/PitScouting/wiki#pit-scouting).
+
+**Why Scout?**
+
+Scouting is necessary for alliance selection. When our team is in the top 8 at a competition, we can use the scouting data (data we have collected on our competition) to decide which teams we want to work with.
 
 ## Pit Scouting
 Pit scouting is data collection in the robotics pits (Where robots are worked on and repaired). We can take pictures, ask questions, and describe their robot.
@@ -46,7 +49,7 @@ Stands scouting is data collection in the stands, where we watch the game. Every
 
 ## Online Research
 
-Placeholder Text
+ORF does not have a dedicated online scouting team yet.
 
 ## Why don't we pick robots by winning record?
 
@@ -57,5 +60,6 @@ From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-benefic
 
 
 ## Why an App?
+**UNDER CONSTRUCTION**
 
-Placeholder Text
+* Judging awards
