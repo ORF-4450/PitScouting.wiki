@@ -3,6 +3,7 @@ Welcome to the ORF Scouting wiki!
 
 # Where is our Data Stored?
 
+Placeholder Text
 
 # How To Scout
 
