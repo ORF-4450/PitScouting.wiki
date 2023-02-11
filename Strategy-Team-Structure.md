@@ -65,6 +65,8 @@ Collects data on:
 Analyzes the rules of the game, and is in charge of keeping the team up to date on the rules.
 Observes rule changes as the season progresses.
 
+Game Analyzers do Data Analysis during competition.
+
 ### Data Analyzer (Records Officer)
 
-Analyzes stands and pit data for alliance selection
+Analyzes stands and pit data for alliance selection.
