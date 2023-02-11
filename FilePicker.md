@@ -61,12 +61,12 @@ File gets set to tmp_file
 
 If file is a txt, dataViewer text gets set to the contents of file
 
-If file is a png, the image display (DisplayedImage) gets enabled. It then checks if tmpFileName is not equal to tmp_file. If that returns as true then they create a new
+If file is a png, the image display (DisplayedImage) gets enabled. It then checks if tmpFileName is not equal to the contents of tmp_file. If that returns as true then they create a new
 [Texture2D](https://docs.unity3d.com/540/Documentation/ScriptReference/Texture2D.html)
-called tex. Tex is loaded as tmp_file using
+called tex. Tex is loaded as the contents of tmp_file using
 [LoadImage](https://docs.unity3d.com/540/Documentation/ScriptReference/Texture2D.LoadImage.html)
-([File.ReadAllBytes](https://docs.unity3d.com/ScriptReference/Windows.File.ReadAllBytes.html)(tmp_file)). 
-After tex is loaded it then sets DisplayedImage to tex and then sets tmpFileName to tmp_file. Otherwise the file is not a png, and DisplayedImage is disabled
+([File.ReadAllBytes](https://docs.unity3d.com/ScriptReference/Windows.File.ReadAllBytes.html)(the contents of tmp_file)). 
+After tex is loaded it then sets DisplayedImage to tex and then sets tmpFileName to the contents of tmp_file. Otherwise the file is not a png, and DisplayedImage is disabled
 
 ### Update()
 **Update()**
