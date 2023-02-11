@@ -36,13 +36,35 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ### Pit Scouter
 
+Pit scouters collect data on other teams in the pits.
+Data includes, but is not limited to:
+* \# of **motors**
+* Type of **Drivebase**
+* Type of game element **manipulator**
+* How the team works with the robot.
+* Favorite starting location
+* Scoring Limitations
+
 ### Stands Scouter
 
+Collects data about teams while they play.
+
 ### Online Scouter
+
+Collects data on:
+* Other team's scouting
+    * What their UI looks like
+    * What they are scouting for
+* Opposing team's recent award winnings (past 3 years)
+* Opposing team's robot mechanisms
 
 ## Analysis
 
 ### Game Analyzer (Strategic Operations Officer)
 
+Analyzes the rules of the game, and is in charge of keeping the team up to date on the rules.
+Observes rule changes as the season progresses.
+
 ### Data Analyzer (Records Officer)
 
+Analyzes stands and pit data for alliance selection
