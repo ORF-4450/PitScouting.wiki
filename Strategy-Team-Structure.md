@@ -55,6 +55,7 @@ Collects data on:
 * Other team's scouting
     * What their UI looks like
     * What they are scouting for
+    * Relays this information to the Software Devs
 * Opposing team's recent award winnings (past 3 years)
 * Opposing team's robot mechanisms
 
