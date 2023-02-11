@@ -42,7 +42,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ## Analysis
 
-### Game Analysis (Strategic Operations Officer)
+### Game Analyzer (Strategic Operations Officer)
 
-### Data Analysis
+### Data Analyzer (Records Officer)
 
