@@ -61,11 +61,11 @@ File gets set to tmp_file
 
 If file is a txt, dataViewer text gets set to the contents of file
 
-If file is a png, the image display (DisplayedImage) gets enabled. It then checks if tmpFileName is not equal to the contents of tmp_file. If that returns as true then they create a new
+If file is a png, the image display (DisplayedImage) gets enabled. It then checks if tmpFileName is not equal to getStringFromFile(tmp_file). If that returns as true then they create a new
 [Texture2D](https://docs.unity3d.com/540/Documentation/ScriptReference/Texture2D.html)
-called tex. Tex is loaded as the contents of tmp_file using
+called tex. Tex is loaded as getStringFromFile(tmp_file) using
 [LoadImage](https://docs.unity3d.com/540/Documentation/ScriptReference/Texture2D.LoadImage.html)
-([File.ReadAllBytes](https://docs.unity3d.com/ScriptReference/Windows.File.ReadAllBytes.html)(the contents of tmp_file)). 
+([File.ReadAllBytes](https://docs.unity3d.com/ScriptReference/Windows.File.ReadAllBytes.html)(getStringFromFile(tmp_file)). 
 After tex is loaded it then sets DisplayedImage to tex and then sets tmpFileName to the contents of tmp_file. Otherwise the file is not a png, and DisplayedImage is disabled
 
 ### Update()
@@ -83,8 +83,22 @@ For every single file in directory.[GetFiles()](https://learn.microsoft.com/en-u
 
 Finally if the [options](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Dropdown-options.html) of dropdown is the equal to files, then all the options in dropdown get set to all the files.
 
-### getStringFromFile()
+### string getStringFromFile()
 **getStringFromFile(FileInfo)**
+
+If the argument file does not exist, it returns with the result "File not found"
+
+Creates a
+[StreamReader](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader?view=net-7.0)
+called sr that is equal to the text that was red from the argument file
+
+Creates a new String called data that is equal to the return value from using
+[getStringFromFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader.readtoend?view=net-7.0)
+on the argument file
+
+It then
+[closes sr](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader.close?view=net-7.0#system-io-streamreader-close)
+and returns the local data string
 
 ### loadFromSelectedFile()
 **loadFromSelectedFile**
