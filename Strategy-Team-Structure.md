@@ -5,7 +5,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ## Scouting
 
-### Scouting Captain
+### Scouting Captain (Intelligence Officer)
 
 > In charge of Strategy Team
 
@@ -25,7 +25,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 > **Has power over Scouting Programmers**
 
-### Scouting Programmer
+### Software Developer
 > Programs the Scouting App
 
 > Programs the Scouting Server
@@ -33,3 +33,16 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 > Document and Comment code they write
 
 > Document/Comment undocumented code
+
+### Pit Scouter
+
+### Stands Scouter
+
+### Online Scouter
+
+## Analysis
+
+### Game Analysis (Strategic Operations Officer)
+
+### Data Analysis
+
