@@ -125,3 +125,23 @@ ResultText changes to say it has been updated.
 
 ### clearFiles()
 **clearFiles()**
+
+It creates a new
+[DirectoryInfo](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo?view=net-7.0)
+at
+[Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html)
+called directory
+
+For every file in the directory if its a txt or png file it gets deleted with resultText giving information about whether its about to be deleted or done being deleted
+
+resultText gives info to the user by saying that all unuploaded files are now deleted, and now its going to delete all uploaded files
+
+It creates a new
+[DirectoryInfo](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo?view=net-7.0)
+at
+[Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html)/uploaded
+called uploaded
+
+If uploaded does exist, for every single folder it checks if there is any files, and if there are it deletes all of them, and then deletes the folder and is constantly change resultText so the user would know. After all the folders are deleted uploaded also gets deleted
+
+It tells the user that all deletion is done by changing resultText and then sets tmpFileName to null.
