@@ -5,7 +5,7 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ## Scouting
 
-### Scouting Captain (Intelligence Officer)
+### Scouting Captain (Senior Intelligence Officer)
 
 In charge of Strategy Team
 
@@ -25,7 +25,7 @@ Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lo
 
 **Has power over Scouting Programmers**
 
-### Software Developer
+### Software Developer (Junior Intelligence Officer)
 Programs the Scouting App
 
 Programs the Scouting Server
