@@ -92,7 +92,7 @@ Creates a
 [StreamReader](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader?view=net-7.0)
 called sr that is equal to the text that was red from the argument file
 
-Creates a new String called data that is equal to the return value from using
+Creates a new string called data that is equal to the return value from using
 [getStringFromFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader.readtoend?view=net-7.0)
 on the argument file
 
@@ -102,6 +102,26 @@ and returns the local data string
 
 ### loadFromSelectedFile()
 **loadFromSelectedFile**
+
+If file is null it returns
+
+It creates a new string called raw which is equal to the string obtained from file using 
+[getStringFromFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.streamreader.readtoend?view=net-7.0)
+
+It creates a new bool called valid which is defaulted to false
+
+For every single string, called line, in a new string[] creating by splitting raw with
+[Split()](https://learn.microsoft.com/en-us/dotnet/api/system.string.split?view=net-7.0)
+If after splitting line again based off of ";" the result for the first string out of all the substrings of line for any line is Version, valid becomes true.
+
+If valid is not true, it sets the text of resultText to and gives warnings about the file being invalid and the version tag missing, and then returns
+
+The do a foreach a second time with the same arguments as the previous time, and if line is null it continues and skips to the next line substring of raw.
+They create a new string[] called broken with all the strings inside the array being created by splitting line by ";".
+If the first string of broken is version, but the second string is not equal to the version inside of the dictionary DS.data it sets the test of resultText about the versions being different, and returns.
+If the dictionary DS.inputs does not contain the first string in broken it continues and skips to the next line substring of raw.
+It changes the value of the the key that is equal to the first string in broken in the inputs dictionary of DS to the second string in broken.
+ResultText changes to say it has been updated.
 
 ### clearFiles()
 **clearFiles()**
