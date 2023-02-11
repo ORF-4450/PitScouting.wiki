@@ -3,6 +3,10 @@ The Scouting Team is made up of programmers. Sometimes, it is difficult to tell 
 
 ## Scouting Captain
 
+> In charge of Strategy Team
+
+> Also a Scouting Programmer
+
 > Keeps the Scouting Team on **schedule**
 
 > Outlines what needs to be done; **Assigns jobs** to Scouting Programmers
