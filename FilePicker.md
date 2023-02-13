@@ -75,7 +75,7 @@ If dropdown is null it returns
 
 It creates a new List of the options in a Dropdown called files
 
-It creates a [DirectoryInfo](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo?view=net-7.0) of [Application.persistentDataPath[(https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html).
+It creates a [DirectoryInfo](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo?view=net-7.0) of [Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html).
 
 It adds a new option called "Choose a file" to files
 
