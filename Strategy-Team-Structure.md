@@ -25,6 +25,8 @@ Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lo
 
 **Has power over Scouting Programmers**
 
+Part of alliance selection
+
 ### Software Developer (Junior Intelligence Officer)
 Programs the Scouting App
 
@@ -33,6 +35,8 @@ Programs the Scouting Server
 Document and Comment code they write
 
 Document/Comment undocumented code
+
+Part of alliance selection.
 
 ### Pit Scouter
 
@@ -44,6 +48,8 @@ Data includes, but is not limited to:
 * How the team works with the robot.
 * Favorite starting location
 * Scoring Limitations
+
+Part of alliance selection
 
 ### Stands Scouter
 
@@ -68,6 +74,10 @@ Observes rule changes as the season progresses.
 
 Game Analyzers do Data Analysis during competition.
 
+Part of alliance selection.
+
 ### Data Analyzer (Records Officer)
 
 Analyzes stands and pit data for alliance selection.
+
+Part of alliance selection.
