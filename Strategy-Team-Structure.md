@@ -1,5 +1,5 @@
 # Team Structure
-The Scouting Team is made up of programmers. Sometimes, it is difficult to tell who gets final say. This is a list of jobs within the team, what it means to have that job, and what kind of power it has.
+The Strategy subteam is a crucial component of the team, but sometimes it is difficult to tell who gets final say, or who gets what job. This is a list of jobs within the team, what it means to have that job, and what kind of power it has.
 
 # Strategy
 
