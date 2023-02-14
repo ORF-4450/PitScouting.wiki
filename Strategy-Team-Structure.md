@@ -41,19 +41,40 @@ Part of alliance selection.
 ### Pit Scouter
 
 Pit scouters collect data on other teams in the pits.
-Data includes, but is not limited to:
+Data includes
 * \# of **motors**
 * Type of **Drivebase**
 * Type of game element **manipulator**
 * How the team works with the robot.
-* Favorite starting location
+* Autonomous Capabilities
 * Scoring Limitations
+* Season specific items
+
+
+Pit Scouters are also part of the Strategy team. They must be trained, and cannot simply be cherrypicked from the rest of the team when competitions come around.
+
+
+To train pit scouters, we need a **Pit Scouting Lead**.
+
+
+Part of alliance selection.
+
+#### Pit Scouting Lead
+
+The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
+Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
+
+
 
 Part of alliance selection
 
 ### Stands Scouter
 
 Collects data about teams while they play.
+
+Most, if not all team members that will be in the stands need to be trained in/part of stands scouting. While 6 people would technically be enough to stands scout, it is much better to rotate between scouters as to allow them to enjoy the competition and take a break. Alliance selection members may choose to be a part creating stands scouting rotations, but the task is up to the Scouting Captain and Pit Scouting Lead to decide on.
+
+Scouting Rotations must be easily available to the entire team, and backup scouters will be needed.
 
 ### Online Scouter
 
