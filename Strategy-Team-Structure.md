@@ -61,18 +61,21 @@ Pit Scouters, the Pit Scouting Lead, and Scouting Captain are in charge of train
 
 Pit Scouters will be assigned teams to scout (to form relationships).
 
-During the first day of competition, pit scouters will scout 3 rotations: morning, afternoon, and evening.
-During the second day of competition, pit scouters will scout 2 rotations: morning, and before the alliance selection part of the competition comes around.
+During the first day of competition, pit scouters will scout 3 rotations: morning (Robot Details), afternoon (Award Details), and evening (Robot Details).
+
+Between the first day and second day will be alliance selection.
+
+During the second day of competition, pit scouters will scout 2 rotations: morning (Robot Details), and afternoon (Targeted (Teams we want to ally with) Robot Details).
 2 Pit scouters (Including Pit Scouting Lead) will be active at a time.
 
 1-2 Backup pit scouters (inactive) will be placed in the stands to help out with stands scouting (and stand scout). If needed, they may replace active Pit Scouters. These people will also be doing stands scouting.
 
 
-Pit scouting may be a part of Online Scouting.
+Pit scouting are a part of Online Scouting.
 
 Part of alliance selection.
 
-#### Pit Scouting Lead
+#### Pit Scouting Lead (Senior ORF Intelligence Agent)
 
 The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
 Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
@@ -80,7 +83,7 @@ Not only is the Pit Scouting Lead in charge of pit scouting during competition, 
 
 Part of alliance selection
 
-### Stands Scouter
+### Stands Scouter (Junior ORF Intelligence Agent)
 
 Collects data about teams while they play.
 
@@ -88,7 +91,7 @@ Most, if not all team members that will be in the stands need to be trained in/p
 
 Scouting Rotations must be easily available to the entire team, and backup scouters will be needed.
 
-### Online Scouter
+### Online Scouter (ORF Intelligence Agent)
 
 Collects data on:
 * Other team's scouting
