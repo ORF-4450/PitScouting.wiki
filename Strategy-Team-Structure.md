@@ -28,7 +28,7 @@ Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lo
 
 Part of alliance selection
 
-### Software Developer (ORF Intelligence Officer)
+### Software Developer (ORF Intelligence Officer - Programming Division)
 Programs the Scouting App
 
 Programs the Scouting Server
@@ -39,7 +39,7 @@ Document/Comment undocumented code
 
 Part of alliance selection.
 
-### Pit Scouting Lead (Senior ORF Intelligence Agent)
+### Pit Scouting Lead (Deputy Chief of ORF Intelligence)
 
 The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
 Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
@@ -47,7 +47,7 @@ Not only is the Pit Scouting Lead in charge of pit scouting during competition, 
 
 Part of alliance selection
 
-### Pit Scouter (ORF Intelligence Agent)
+### Pit Scouter (ORF Intelligence Agent - Pit Division)
 
 Pit scouters collect data on other teams in the pits.
 Data includes
@@ -83,7 +83,7 @@ Pit scouting are a part of Online Scouting.
 
 Part of alliance selection.
 
-### Online Scouter (ORF Intelligence Agent)
+### Online Scouter (ORF Intelligence Agent - Web Division)
 
 Collects data on:
 * Other team's scouting
@@ -93,7 +93,7 @@ Collects data on:
 * Opposing team's recent award winnings (past 3 years)
 * Opposing team's robot mechanisms
 
-### Stands Scouter (Junior ORF Intelligence Agent)
+### Stands Scouter (ORF Intelligence Agent - Stands Division)
 
 Collects data about teams while they play.
 
