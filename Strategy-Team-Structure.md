@@ -51,8 +51,7 @@ Data includes
 * Season specific items
 
 
-Pit Scouters are also part of the Strategy team. They must be trained, and cannot simply be cherrypicked from the rest of the team when competitions come around.
-
+Pit Scouters are also part of the Strategy team. They must be trained, and cannot simply be cherrypicked from the rest of the team when competitions come around. Pit Scouters are the Elite in Scouting; They are our gladiators; our warriors; our commanders of scouting.
 
 To train pit scouters, we need a **Pit Scouting Lead**.
 
@@ -68,7 +67,7 @@ Between the first day and second day will be alliance selection.
 During the second day of competition, pit scouters will scout 2 rotations: morning (Robot Details), and afternoon (Targeted (Teams we want to ally with) Robot Details).
 2 Pit scouters (Including Pit Scouting Lead) will be active at a time.
 
-1-2 Backup pit scouters (inactive) will be placed in the stands to help out with stands scouting (and stand scout). If needed, they may replace active Pit Scouters. These people will also be doing stands scouting.
+1-2 Backup pit scouters (inactive) will be placed in the stands to do and help with stands scouting. If needed, they may replace active Pit Scouters). Having pit scouters in the stands is important- without them, we would not have enough people in the stands for stands scouting.
 
 
 Pit scouting are a part of Online Scouting.
