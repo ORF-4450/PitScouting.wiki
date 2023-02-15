@@ -5,7 +5,7 @@ The Strategy subteam is a crucial component of the team, but sometimes it is dif
 
 ## Scouting (ORF Intelligence)
 
-### Scouting Captain (ORF Intelligence Captain)
+### Scouting Captain (Chief of ORF Intelligence)
 
 In charge of Strategy Team
 
