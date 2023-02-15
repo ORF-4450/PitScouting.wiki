@@ -39,6 +39,14 @@ Document/Comment undocumented code
 
 Part of alliance selection.
 
+### Pit Scouting Lead (Senior ORF Intelligence Agent)
+
+The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
+Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
+
+
+Part of alliance selection
+
 ### Pit Scouter (ORF Intelligence Agent)
 
 Pit scouters collect data on other teams in the pits.
@@ -74,14 +82,6 @@ During the second day of competition, pit scouters will scout 2 rotations: morni
 Pit scouting are a part of Online Scouting.
 
 Part of alliance selection.
-
-### Pit Scouting Lead (Senior ORF Intelligence Agent)
-
-The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
-Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
-
-
-Part of alliance selection
 
 ### Online Scouter (ORF Intelligence Agent)
 
