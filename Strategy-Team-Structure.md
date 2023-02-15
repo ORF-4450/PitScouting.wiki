@@ -5,7 +5,7 @@ The Strategy subteam is a crucial component of the team, but sometimes it is dif
 
 ## Scouting (ORF Intelligence)
 
-### Scouting Captain (Senior Intelligence Officer)
+### Scouting Captain (ORF Intelligence Captain)
 
 In charge of Strategy Team
 
@@ -27,7 +27,7 @@ Outlines out what needs to be scouted for (2022: Teleop upper hub shots, Auto lo
 
 Part of alliance selection
 
-### Software Developer (Junior Intelligence Officer)
+### Software Developer (ORF Intelligence Officer)
 Programs the Scouting App
 
 Programs the Scouting Server
@@ -74,21 +74,13 @@ Pit scouting are a part of Online Scouting.
 
 Part of alliance selection.
 
-#### Pit Scouting Lead (Senior ORF Intelligence Agent)
+### Pit Scouting Lead (Senior ORF Intelligence Agent)
 
 The Pit Scouting Lead is in charge of pit scouting during competition, and _must_ be in contact with the Software Developers/Pit Scouters in case an issue arises.
 Not only is the Pit Scouting Lead in charge of pit scouting during competition, but they're in charge of training pit scouters (and part of training stands scouters) during offseason. The Pit Scouting Lead is also part of the process for picking Pit Scouters.
 
 
 Part of alliance selection
-
-### Stands Scouter (Junior ORF Intelligence Agent)
-
-Collects data about teams while they play.
-
-Most, if not all team members that will be in the stands need to be trained in/part of stands scouting. While 6 people would technically be enough to stands scout, it is much better to rotate between scouters as to allow them to enjoy the competition and take a break. Alliance selection members may choose to be a part creating stands scouting rotations, but the task is up to the Scouting Captain and Pit Scouting Lead to decide on.
-
-Scouting Rotations must be easily available to the entire team, and backup scouters will be needed.
 
 ### Online Scouter (ORF Intelligence Agent)
 
@@ -99,6 +91,15 @@ Collects data on:
     * Relays this information to the Software Devs
 * Opposing team's recent award winnings (past 3 years)
 * Opposing team's robot mechanisms
+
+### Stands Scouter (Junior ORF Intelligence Agent)
+
+Collects data about teams while they play.
+
+Most, if not all team members that will be in the stands need to be trained in/part of stands scouting. While 6 people would technically be enough to stands scout, it is much better to rotate between scouters as to allow them to enjoy the competition and take a break. Alliance selection members may choose to be a part creating stands scouting rotations, but the task is up to the Scouting Captain and Pit Scouting Lead to decide on.
+
+Scouting Rotations must be easily available to the entire team, and backup scouters will be needed.
+
 
 ## Analysis
 
