@@ -1,33 +1,45 @@
 ## Variables
 
 ### DS
-**DataStorage**
+**[DataStorage](https://github.com/ORF-4450/PitScouting/wiki/DataStorage)**
 
 DataStorage script to pull data from.
 
 ### MainMenu
-**GameObject**
+**[GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html)**
+
+The parent GameObject of all the other GameObjects that the main menu consists of, for easier access of enabling and disabling the main menu.
 
 ### ScoutingMenu
-**GameObject**
+**[GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html)**
+
+The parent GameObject of all the other GameObjects that the scouting menu consists of, for easier access of enabling and disabling the scouting menu.
 
 ### FileMenu
-**GameObject**
+**[GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html)**
+
+The parent GameObject of all the other GameObjects that the file menu consists of, for easier access of enabling and disabling the file menu.
 
 ### dropdown
-**Dropdown**
+**[Dropdown](https://docs.unity3d.com/2018.4/Documentation/ScriptReference/UI.Dropdown.html)**
+
+A dropdown of all the possible files to choose from
 
 ### dataViewer
-**Text**
+**[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
 
 ### file
 **FileInfo**
 
 ### resultText
-**Text**
+**[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
+
+Tells the user the result of the current action.
 
 ### Displayed Image
-**RawImage**
+**[RawImage](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.RawImage.html)**
+
+If the file is an image, shows the image. Otherwise does nothing and his disabled.
 
 ## Functions
 
