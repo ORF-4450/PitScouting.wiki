@@ -28,8 +28,12 @@ A dropdown of all the possible files to choose from
 ### dataViewer
 **[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
 
+If the file is a text file, shows the text. Does not get disabled if this is false, but has no content and the DisplayedImage is shown instead.
+
 ### file
-**FileInfo**
+**[FileInfo](https://learn.microsoft.com/en-us/dotnet/api/system.io.fileinfo?view=net-7.0)**
+
+Stores the file that is currently being worked with
 
 ### resultText
 **[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
