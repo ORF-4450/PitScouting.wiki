@@ -47,7 +47,7 @@ Pit scouting is data collection in the robotics pits (Where robots are worked on
 ## Stands Scouting
 Stands scouting is data collection in the stands, where we watch the game. Every game, 6 scouters watch 1 robot each on the field (Each scouter is assigned a starting location. The robot that is placed in this location will be the robot they scout). They will record not how many points the robot got, but where the points are coming from, and when (Autonomous vs Teleop vs Endgame).
 
-## Online Research
+## Online Scouters
 
 ORF does not have a dedicated online scouting team yet.
 
