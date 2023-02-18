@@ -1,14 +1,40 @@
 ## Variables
 ### DS
-**DataStorage**
+**[DataStorage](https://github.com/ORF-4450/PitScouting/wiki/DataStorage)**
+
+
+
 ### key
-**string**
+**[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
+
+
+
 ### prefix
-**string**
+**[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
+
+
+
 ### suffix
-**string**
+**[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
+
+
+
 ### text
-**Text**
+**[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
+
+
+
 ## Functions
 ### Start()
+**Start()**
+
+If an error happens, such as DS or key being null, this script gets disabled
+
+Sets text to the component returned by [GetComponent()](https://docs.unity3d.com/ScriptReference/GameObject.GetComponent.html)
+
 ### LateUpdate()
+**LateUpdate()**
+
+If text is not null, and data in DS contains the key, which is the string variable key in this script, the text of text gets set to the prefix + the value of the key from data in DS + the suffix.
+
+Otherwise the text of text says that the key does not exist
