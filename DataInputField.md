@@ -17,7 +17,7 @@ Component the user inputs text into.
 
 If ds is null it gives an error, disables the GameObject this script is on, and stops running. 
 
-Sets input to the component returned by [GetComponent](https://docs.unity3d.com/ScriptReference/GameObject.GetComponent.html)<InputField>()
+Sets input to the component returned by [GetComponent()](https://docs.unity3d.com/ScriptReference/GameObject.GetComponent.html)<InputField>
 
 ### FixedUpdate()
 **FixedUpdate()**
