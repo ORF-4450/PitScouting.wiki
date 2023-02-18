@@ -2,27 +2,27 @@
 ### DS
 **[DataStorage](https://github.com/ORF-4450/PitScouting/wiki/DataStorage)**
 
-
+Placeholder
 
 ### key
 **[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
 
-
+Placeholder
 
 ### prefix
 **[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
 
-
+The text that goes before the value of the key
 
 ### suffix
 **[string](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)**
 
-
+The text that goes after the value of the key
 
 ### text
 **[Text](https://docs.unity3d.com/2019.1/Documentation/ScriptReference/UI.Text.html)**
 
-
+Placeholder
 
 ## Functions
 ### Start()
