@@ -93,6 +93,9 @@ Collects data on:
 * Opposing team's recent award winnings (past 3 years)
 * Opposing team's robot mechanisms
 
+
+Watches competitions on twitch to observe issues we may encounter
+
 ### Stands Scouter (ORF Intelligence Agent - Stands Division)
 
 Collects data about teams while they play.
