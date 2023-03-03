@@ -3,18 +3,25 @@ Welcome to the ORF Scouting wiki!
 
 # Where is our Data Stored?
 
-Placeholder Text
+Pit scouting data is stored in this [google sheet](https://docs.google.com/spreadsheets/d/1De3G0N53tk8LeQx9lYFPNxRv6NTjTdZt8M8NXmXs2jE/edit#gid=1103749201).
+
+
+Stands scouting data is stored in this [google sheet](https://docs.google.com/spreadsheets/d/1N1i6EP5j33vsVGDgUi5um9xAgpaEEznFEuHEcu2gV5E/edit#gid=649429989).
 
 # How To Scout
 
+
+**How To Enter Pit Scouting Mode**
+
+In the main menu where you select the position of the robot you are scouting, there is a camera button. Tapping the camera button will activate pit scouting mode. You can then hit "Launch Pit Scouter" to enter the scouting menus.
 
 **Help! I found a bug!**
 
 1. Restart the device
 2. If that didn't fix it, contact a member of the scouting team. They will then:
-1. Diagnose the problem: It may be miscommunication rather than a bug
-2. If the bug is not critical, the problem may be fixed after the competition
-3. If the bug is critical and halts scouting, the member of the scouting team can send the problem to a higher up (Scouting Captain) to solve.
+   1. Diagnose the problem: It may be miscommunication rather than a bug
+   2. If the bug is not critical, the problem may be fixed after the competition
+   3. If the bug is critical and halts scouting, the member of the scouting team can send the problem to a higher up (Scouting Captain) to solve.
 
 
 
@@ -25,10 +32,9 @@ You will find your scouting position on the back of your tablet, on a long piece
 If possible, it would be great to use personal devices for scouting, as we don't have backup devices. Meet the scouting captain to discuss uploading the app to your Android device.
 
 
-
 **When do we scout?**
 
-Placeholder Text
+You will be assigned pit scouting or stands scouting in the Pit Schedule. Contact the Scouting Captain or Pit Scouting Captain for the rotations.
 
 # How to update the app
 
