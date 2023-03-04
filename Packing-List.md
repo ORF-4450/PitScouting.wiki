@@ -5,7 +5,8 @@ In Scouting Bag:
 * 1 Power Strip
 * 1+ Scouting PC
 * 18 Emergency Pit Scouting Sheets
-* 10 blank pieces of paper
+* 1 Clipboard (For the scouting captain, and to hold the paper
+   * Pieces of paper
 
 
 Not in Scouting Bag:
