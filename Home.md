@@ -65,7 +65,8 @@ From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-benefic
 
 
 
-## Why an App?
-**UNDER CONSTRUCTION**
+## Why Our Own App?
 
-* Judging awards
+Having our own scouting app allows us to be more independent. As Unity is not a common method of app building in the FRC community, we are pioneering a new way of scouting. By pioneering new ideas, we can further contribute to the FRC scouting community.
+
+ORF believes that it is important for programmers to be able to experience many programming languages. Our app is developed using Unity C#, so it is the perfect opportunity for our members to experience another programming language.
