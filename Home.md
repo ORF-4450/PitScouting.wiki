@@ -65,7 +65,7 @@ From [Is Scouting Beneficial?](https://www.chiefdelphi.com/t/is-scouting-benefic
 
 
 
-## Why Our Own App?
+# Why Our Own App?
 
 Having our own scouting app allows us to be more independent. As Unity is not a common method of app building in the FRC community, we are pioneering a new way of scouting. By pioneering new ideas, we can further contribute to the FRC scouting community.
 
